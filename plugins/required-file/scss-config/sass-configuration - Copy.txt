@@ -1,0 +1,4 @@
+https://stackoverflow.com/questions/55418063/ignore-some-scss-files-in-vscode-live-sass-compiler
+
+
+

@@ -1,0 +1,14 @@
+
+   How To create Desktop Github Desktop 
+  
+  1. select menu New repositories > repositories-name > pata
+  
+  How To create Web Github 
+
+  1. New button repositories > Repository name > Private
+  2. setting > Collaborators > Manage access > add user email id
+  
+	 
+	 
+	 
+  

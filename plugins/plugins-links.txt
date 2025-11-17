@@ -1,0 +1,43 @@
+https://keenthemes.com/metronic
+http://jquery.eisbehr.de/lazy/
+https://select2.org/
+https://jqueryniceselect.hernansartorio.com/
+https://www.daterangepicker.com/
+
+ // silder 
+https://swiperjs.com/demos
+https://kenwheeler.github.io/slick/
+https://owlcarousel2.github.io/OwlCarousel2/
+
+// animation 
+https://wowjs.uk/
+https://gijsroge.github.io/tilt.js/
+https://michalsnik.github.io/aos/
+
+
+https://www.google.com/recaptcha/about/
+
+https://autotyping.smarty.rs/
+https://alvarotrigo.com/pagePiling/#page1
+https://bootstrap-tagsinput.github.io/bootstrap-tagsinput/examples/
+https://summernote.org/ 
+https://www.lightgalleryjs.com/  
+https://getbutton.io/
+https://developers.facebook.com/docs/plugins/page-plugin/
+
+// Shape Layer
+https://svgwave.in/rn.uno/
+https://uigradients.com/#Lawrencium
+
+ // SEO
+https://analytics.google.com/analytics/web/
+https://gtmetrix.com/
+https://compress-or-die.com/webp
+https://www.browserstack.com/
+https://getwaves.io/
+
+
+
+
+
+

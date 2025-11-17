@@ -1,0 +1,10 @@
+ Auto close tag
+ easy less
+ live sass compiler
+ live server
+ material icon theme
+ Hightlight matching tag 
+ html class suggestions
+ image priview
+ minify
+ 

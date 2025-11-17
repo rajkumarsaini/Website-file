@@ -1,0 +1,103 @@
+
+
+{  "liveSassCompile.settings.formats": [
+        // {
+        //     "format": "compressed",
+        //     "extensionName": ".min.css",
+        //     // "savePath": "/Parallax/css"
+        // },
+        // {
+        //     "format": "compressed",
+        //     "extensionName": ".css",
+        //     // "savePath": "/Parallax/css"
+        // },
+        // {
+        //     "format": "compressed",
+        //     "extensionName": ".min.css",
+        //     "savePath": "/assets/css"
+        // },
+        // {
+        //     "format": "compressed",
+        //     "extensionName": ".min.css",
+        //     "savePath": "/public/assets/plugins/do-not-edit/css"
+        // },
+        // {
+        //     "format": "compressed",
+        //     "extensionName": ".min.css",
+        //     "savePath": "/assets/plugins/do-not-edit/css"
+        // },
+        // {
+        //     "extensionName": ".min.css",
+        //     "format": "compressed",
+        //     "savePath": "/public/libs/css"
+        // },
+        // {
+        //     "extensionName": ".min.css",
+        //     "format": "compressed",
+        //     "savePath": "/public/assets/css"
+        // },
+        // {
+        //     "extensionName": ".min.css",
+        //     "format": "compressed",
+        //     "savePath": "/assets/css"
+        // },
+        // {
+        //     "extensionName": ".min.css",
+        //     "format": "compressed",
+        //     "savePath": "/css/scss/css"
+        // },
+        // {
+        //     "extensionName": ".min.css",
+        //     "format": "compressed",
+        //     "savePath": "/public/assets/css/scss/css"
+        // },
+        // {
+        //     "extensionName": ".min.css",
+        //     "format": "compressed",
+        //     "savePath": "/public/assets/css"
+        // }
+        // IMG GLOBAL INFOTECH PVT LTD
+       // {
+        //    "extensionName": ".min.css",
+        //    "format": "expanded",
+      //      "savePath": "/public/assets/plugins/do-not-edit/css"
+       // },
+
+         // Brain idea
+         {
+            "extensionName": ".min.css",
+            "format": "expanded",
+            "savePath": "/plugins/do-not-edit/css"
+        },
+        // {
+        //     "extensionName": ".min.css",
+        //     "format": "compressed",
+        //     "savePath": "/css"
+        // }
+    ],
+    "liveSassCompile.settings.excludeList": [
+
+        "**/node_modules/**",
+        ".vscode/**",
+        "**/plugins/**",
+        "**/less/**",
+         "**/libs/**",
+        "**/resources/**",
+        "**/config/**",
+        // "path/subpath/*[!(file1|file2)].scss"
+    ],
+    "workbench.iconTheme": "material-icon-theme",
+    "liveSassCompile.settings.includeItems": [
+    
+        
+    
+    
+        
+    ],
+    "liveSassCompile.settings.showAnnouncements": null,
+    "git.ignoreMissingGitWarning": true,
+    "liveSassCompile.settings.rootIsWorkspace": null,
+    "liveSassCompile.settings.useNewCompiler": false,
+    "editor.codeActionsOnSave": {},
+
+}

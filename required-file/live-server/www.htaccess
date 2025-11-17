@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST}  !^www\.valleyworld\.in$ [NC]
+RewriteRule ^(.*) http://valleyworld.in/$1 [L,R]

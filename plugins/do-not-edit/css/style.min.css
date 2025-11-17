@@ -1,0 +1,51 @@
+/* Breakpoints Device // bp = breckpoints
+	// sm = small
+	// md = medium
+	// lg = large
+	// xl = extra large
+	// xxl = extra extra large
+*/
+/* No media query for `xs` since this is the default in Bootstrap */
+/* Small devices (landscape phones, 576px and up) */
+/* // Medium devices (tablets, 768px and up) */
+/* // Large devices (desktops, 992px and up) */
+/* // X-Large devices (large desktops, 1200px and up) */
+/* // X-Large devices (large desktops, less than 1400px) */
+/* // XX-Large devices (larger desktops, 1400px and up) */
+/* // X-Large devices (large desktops, less than 1400px) */
+/* // Large devices (desktops, less than 1200px) */
+/* // Medium devices (tablets, less than 992px) */
+/* // Small devices (landscape phones, less than 768px) */
+/* // X-Small devices (portrait phones, less than 576px) */
+/* // XX-Large devices (larger desktops) */
+/* // No media query since the xxl breakpoint has no upper bound on its width */
+/* // Use For rem font size in CSS */
+html {
+  font-size: 62.5%;
+}
+
+html {
+  font-size: 100%;
+}
+
+html {
+  font-size: 150%;
+}
+
+/* Responsive 2k and 4k Screen View 2k - 2048px X 1080px and 4k - 3840px X 2160px  */
+/* Use in Container Width size in 2K and 4K size */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 78%;
+  }
+}
+@media (min-width: 1800px) {
+  html {
+    font-size: small;
+  }
+}
+@media (min-width: 3500px) {
+  html {
+    font-size: x-large;
+  }
+}

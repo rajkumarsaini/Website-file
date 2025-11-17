@@ -1,0 +1,534 @@
+
+<!-- lazy loading plugin jquery  -->
+http://jquery.eisbehr.de/lazy/
+
+<!-- theme dark and light plugins -->
+
+https://darkmodejs.learn.uno/
+
+
+<!-- Calendar plugins -->
+
+https://fullcalendar.io/
+
+
+<!-- datepicke -->
+ https://t-datepicker.getqwerty.com/index.html
+ 
+   
+ <!-- Slider Swiper and Owl Cursoule  -->
+   https://swiperjs.com/demos
+ 
+ <!-- Fullpage Scrolling -->
+ https://alvarotrigo.com/fullPage/extensions/water-effect.html#secondPage/1
+ 
+ 
+ <!-- icons All -->
+	https://themify.me/builder-pro
+	https://www.toptal.com/designers/htmlarrows/
+ 
+ <!-- wave shape -->
+	https://getwaves.io/
+	https://svgwave.in/
+	https://www.softr.io/
+
+
+ <!-- Darkmode Website -->
+	https://darkmodejs.learn.uno/
+
+  <!-- Google recaptcha -->
+https://www.google.com/recaptcha/about/
+
+   <!-- All animationh -->
+https://wowjs.uk/
+https://michalsnik.github.io/aos/
+https://gijsroge.github.io/tilt.js/
+https://www.typeitjs.com/demos/
+https://autotyping.smarty.rs/
+https://alvarotrigo.com/pagePiling/#page1
+
+  <!-- Input Textbox Tag  -->
+https://larainfo.com/blogs/bootstrap-5-tags-input-examples
+https://bootstrap-tagsinput.github.io/bootstrap-tagsinput/examples/
+
+  <!-- Summernote  -->
+https://summernote.org/ 
+
+  <!-- Gallery Plugins -->
+https://www.lightgalleryjs.com/  
+https://www.elevateweb.co.uk/image-zoom/examples/
+
+https://codepen.io/grayghostvisuals/pen/GIigc // Cube Rotate with animation
+https://codepen.io/grayghostvisuals/pen/GIigc?editors=1100
+
+  <!-- Flag Selects -->
+
+http://www.lib4dev.in/info/blazeworx/flagstrap/29314463
+https://cdnlib.net/en/flagstrap
+
+   <!-- /*  Sweets Alert */ -->
+    https://sweetalert.js.org/guides/
+	https://sweetalert2.github.io/
+  
+   
+   <!-- /* Nice Slect Active */ -->
+
+https://jqueryniceselect.hernansartorio.com/
+
+https://cdnjs.com/
+
+
+  <!-- //===== Slick Carousel =====// -->
+
+
+https://kenwheeler.github.io/slick/
+
+https://www.landmarkmlp.com/js-plugin/owl.carousel/
+
+  <!-- Slider library -->
+https://swiperjs.com/ 
+https://owlcarousel2.github.io/OwlCarousel2/
+https://www.jqueryscript.net/demo/Powerful-Customizable-jQuery-Carousel-Slider-OWL-Carousel/
+
+<!-- scrolltrigge plugin -->
+
+https://greensock.com/scrolltrigger/
+
+
+https://www.google.com/recaptcha/about/
+
+
+https://intl-tel-input.com/
+  
+   <!-- icon library -->
+https://simpleicons.org/
+
+
+ <!-- FontAwesome 5 Js -->
+  <script src="https://kit.fontawesome.com/0b8334f960.js" crossorigin="anonymous"></script>
+  <!-- FontAwesome 6 Js -->
+  <script src="https://kit.fontawesome.com/3080004259.js" crossorigin="anonymous"></script>
+
+<!-- rangeslider-->
+
+https://api.jquerymobile.com/rangeslider/
+
+
+   <!-- Scrolling plugins -->
+   
+https://alvarotrigo.com/   
+http://prinzhorn.github.io/skrollr/ 
+http://scrollmagic.io/
+https://pixelcog.github.io/parallax.js/
+https://alvarotrigo.com/multiScroll/#third
+http://johnpolacek.github.io/superscrollorama/
+
+   <!-- smooth-scroll plugins -->
+
+https://github.com/kswedberg/jquery-smooth-scroll
+https://idiotwu.github.io/smooth-scrollbar/
+
+
+
+ https://whatshelp.io/widget //Links add Website//
+
+ https://developers.facebook.com/docs/messenger-platform/discovery/customer-chat-plugin/ //Facebook messenger in Website//
+
+ https://developers.facebook.com/docs/plugins/page-plugin/                        // Facebook page in Website //
+
+ https://developer.twitter.com/en/docs/twitter-for-websites/overview.html  // twitter page in Website //
+
+ https://www.google.co.in/maps     // maps page in Website //
+
+https://www.smartsupp.com/app/dashboard // username: sraj39301@gmail.com ,password raj@1997
+
+https://salesiq.zoho.in/indian/index#setting/user // username: sraj39301@gmail.com ,password raj@1997
+
+https://www.mylivechat.com/dashboard/dashboard.ascx // username: sraj39301@gmail.com ,password raj@1997
+
+ https://developers.facebook.com/docs/plugins/page-plugin
+ https://developer.twitter.com/en/docs/twitter-for-websites/overview
+
+https://magicmousejs.web.app/
+ 
+  <!-- Scroll  -->
+https://perfectscrollbar.com/
+
+
+
+ <!-- Shape Generate -->
+https://svgwave.in/
+
+     <!-- Sweetalert -->
+  
+	https://sweetalert2.github.io/
+	https://lipis.github.io/bootstrap-sweetalert/
+	https://sweetalert.js.org/guides/
+	
+	
+	<!-- swiperjs Links -->
+	
+	https://swiperjs.com/
+	https://kenwheeler.github.io/slick/
+	https://alvarotrigo.com/fullPage/#page1
+	https://bansal.io/pattern-css
+	https://alvarotrigo.com/pagePiling/#page2
+
+	https://sweetalert2.github.io/
+	https://lipis.github.io/bootstrap-sweetalert/
+	
+	
+	
+
+https://jitter.video/
+
+
+ <!--  Flip Js -->
+http://www.turnjs.com/#
+
+https://uigradients.com/#ByDesign
+
+<!-- FontAwesome 5  -->
+<script src="https://kit.fontawesome.com/0b8334f960.js" crossorigin="anonymous"></script> 
+
+dummy content
+https://loremipsum.io/
+
+
+https://www.newocr.com/
+
+
+
+https://www.devsnews.com/template/micoach/micoach/index.html  // sidebar on click do it overlay open dark body
+https://templates.hibootstrap.com/jexi/default/index-3.html //  Dropdawn Smooth Effect on Click
+https://irtech.biz/tf/oxo/				   // 	scrollbar Body 	
+
+
+
+https://simplelineicons.github.io/
+<!-- Fontawesome 4,5,6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/fontawesome.min.css" />
+<!-- Header Fixed after Scrolling  -->
+  <script>
+        $(window).scroll(function(){
+        if ($(window).scrollTop() >= 300) {
+            $('.fixedheader').addClass('fixed');
+        }
+        else {
+             $('.fixedheader').removeClass('fixed');
+        }
+        });
+<!-- smooth-scroll Js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/smooth-scroll/16.1.3/smooth-scroll.min.js"></script>
+<!-- FontAwesome 5 Js -->
+   <script src="https://kit.fontawesome.com/0b8334f960.js" crossorigin="anonymous"></script>
+  <!-- FontAwesome 6 Js -->
+  <script src="https://kit.fontawesome.com/3080004259.js" crossorigin="anonymous"></script>
+
+https://simplelineicons.github.io/
+https://yookits.com/demo/materialx-pro/icons/themify-icons.html
+
+https://fontawesome.com/
+https://fonts.google.com/
+https://www.flaticon.com/
+https://tutorial.techaltum.com/
+https://www.lipsum.com/
+
+background: linear-gradient(rgba(5, 10, 42, 0.85), rgba(18, 27, 130, 0.9)), url(../images/bg-pattern.png);
+linear-gradient use in CSS with image
+
+
+( em )  Element 
+( rem ) Root element 
+
+html{
+   font-size: 62.5%;
+}
+html{
+   font-size: 100%;
+}
+html{
+   font-size: 150%;
+}
+2k - 2048X1080
+4k - 3840X2160
+Noted
+
+
+/* Media Query Small Device, Medium Device, Large Device, X-Large , XX-Large Device */    
+   
+@media only screen and (min-width:320px) and (max-width:767.98px){
+
+@media only screen and (min-width:320px) and (max-width:575.98px){}
+
+@media only screen and (min-width:576) and (max-width:767.98px){}
+
+@media only screen and (min-width:768px) and (max-width:992px){}
+
+@media only screen and (min-width:768px) and (max-width:1200px){}
+
+@media only screen and (min-width:768px) and (max-width: 1399.98px){}
+
+@media only screen and (min-width:768px) and (max-width: 1400px){}
+
+@media only screen and (min-width:767.98px) and (max-width:1399.98px){}
+@media only screen and (min-width:1080px) and (max-width:1160px){}
+  
+/* Responsive 2k and 4k Screen View 2k - 2048px X 1080px and 4k - 3840px X 2160px  */
+
+@media only screen and (min-width:1080px) and (max-width:2048px){}
+@media only screen and (min-width:2160px) and (max-width:3840px){} 
+
+@media (min-width: 1400px){
+    .container{
+        max-width: 78%;
+    }
+  }
+ @media (min-width: 1800px){
+    html{
+       font-size:small;
+    }
+  }
+   @media (min-width: 3500px){
+    html{
+       font-size:x-large;
+    }
+  }
+  
+  https://summernote.org/
+  
+  /* How to add multiple values in a single CSS property*/ 
+p{
+  font: italic small-caps bold 12px/30px Georgia, serif;
+}
+
+1. beautify 
+2. auto-tag close
+3. live server
+4. live sass compiler
+5. Material Icon Theme
+6. CSS auto prefix
+7. highlight matching tag
+visual studio code install extension
+
+
+The prefixes used are:
+-webkit- (Chrome, Safari, iOS Safari / iOS WebView, Android)
+-moz- (Firefox)
+-ms- (Edge, Internet Explorer)
+-o- (Opera, Opera Mini
+
+body::-webkit-scrollbar {
+        width: 8px;
+        background-color: #f2f2f2
+ }
+body::-webkit-scrollbar-thumb {
+    background: #231f20;
+}
+
+
+ 
+https://www.tidio.com/  
+
+ Skip Point Web Designing 
+
+1. Google Insight Speed 
+2. How to add Google reCAPTCHA 
+https://bootstrapious.com/p/bootstrap-recaptcha
+
+3. responsive (2k, 4k)
+4. 
+
+
+
+https://simplelineicons.github.io/
+https://yookits.com/demo/materialx-pro/index.html
+
+
+
+Icons Websites
+https://fontawesome.com/
+https://www.iconfinder.com/
+https://www.flaticon.com/
+https://basicons.xyz/
+
+Gradient Websites
+https://www.gradientmagic.com/
+https://webkul.github.io/coolhue/
+https://webgradients.com/
+https://gradients.party/
+https://gradienthunt.com/
+https://www.eggradients.com/
+
+
+https://analytics.google.com/analytics/web/
+https://gtmetrix.com/
+
+https://compress-or-die.com/webp
+
+
+browser compatibility testing
+https://www.browserstack.com/
+
+https://wowjs.uk/docs.html
+
+https://kenwheeler.github.io/slick/
+sliders
+
+minify css js
+https://www.minifier.org/
+
+Query Nice Select
+https://jqueryniceselect.hernansartorio.com/
+
+https://select2.org/
+
+Sweets Alert Js
+https://sweetalert.js.org/guides/
+
+Dark mode js laibray
+https://darkmodejs.learn.uno/
+
+bootstrap-datepicker
+https://bootstrap-datepicker.readthedocs.io/en/latest/
+https://getdatepicker.com/4/Installing/
+
+ Smooth Scroll 
+https://cdnjs.com/libraries/smoothscroll/1.4.10
+ 
+  summernote
+https://summernote.org/
+
+ select Bootsratp 
+
+https://developer.snapappointments.com/bootstrap-select/methods/
+
+   Dark mode
+https://developer.snapappointments.com/bootstrap-select/methods/
+
+
+  Images / Gallery / Zooming
+https://fancyapps.com/
+
+
+ Website Materials 
+   
+ Slider Swiper and Owl Cursoule 
+   https://swiperjs.com/demos
+ 
+ Fullpage Scrolling
+ https://alvarotrigo.com/fullPage/extensions/water-effect.html#secondPage/1
+ 
+ https://webp-converter.com/
+
+ icons All
+	https://themify.me/builder-pro
+	https://www.toptal.com/designers/htmlarrows/
+ 
+wave shape
+	https://getwaves.io/
+	https://svgwave.in/
+	https://www.softr.io/
+
+ Scrolling 
+	https://alvarotrigo.com/pagePiling/#page2
+
+ Darkmode Website
+	https://darkmodejs.learn.uno/
+
+  Google recaptcha
+https://www.google.com/recaptcha/about/
+
+   All animation
+https://wowjs.uk/
+https://michalsnik.github.io/aos/
+https://gijsroge.github.io/tilt.js/
+https://www.typeitjs.com/demos/
+
+
+
+
+
+https://amp.dev/
+https://analytics.google.com/analytics/web/
+https://trends.google.com/trends/?geo=US
+https://whatismyipaddress.com/
+https://sweetalert.js.org/guides/
+https://www.figma.com/
+https://www.mockplus.com/
+https://www.invisionapp.com/
+https://www.mockflow.com/
+https://www.figma.com/templates/wireframe-kits/
+https://www.invisionapp.com/
+
+
+ Work It On Website
+https://www.remove.bg/
+
+
+
+Bootstrap 
+Swiper Touch Slider
+Revolution Slider
+Google Web Fonts 
+Animate CSS
+Font Awesome Icon
+Thimify Icon
+Animation
+Isotope Filtering
+https://developers.google.com/
+Fully Responsive
+Smooth Transition Effect
+
+ Fake Recent Sales Notification Popup
+ Move Effects Hover Images
+ Slick slider
+ Onchane Images
+ Side Toggle Menu
+ Top Side Toggle
+ Fixedheader
+ imagezoom
+ Conter Number 
+ Top Silde
+ Loader
+ Open Right Side Form
+ One Silder
+ Smooth scroll
+
+
+ For Use Icons
+
+	https://www.flaticon.com/
+	https://www.iconfinder.com/
+	https://themify.me/themify-icons
+	https://uigradients.com/#GradeGrey
+	https://hackerthemes.com/bootstrap-cheatsheet/   
+	https://www.freepik.com/
+	https://uigradients.com/#Shifty
+	https://unminify.com/
+	https://imagecompressor.com/
+	https://cssminifier.com/
+	https://www.lipsum.com/
+	https://fontawesome.com/v4.7.0/
+	https://github.com/
+	https://lineicons.com/
+	https://materializecss.com/
+	https://www.iconfinder.com/
+	https://codeigniter.com/
+	https://cakephp.org/
+	https://analytics.google.com/analytics/web/
+
+Find encript code
+https://www.md5online.org/md5-decrypt.html
+
+ 
+ 
+ 
+ Slider plugins
+ 
+kenwheeler.github.io
+embla-carousel.com
+swiperjs.com
+naver.github.io/egjs-flicking
+splidejs.com

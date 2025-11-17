@@ -1,0 +1,17 @@
+https://stackoverflow.com/questions/55418063/ignore-some-scss-files-in-vscode-live-sass-compiler
+
+
+ "liveSassCompile.settings.excludeList": [
+
+        "**/node_modules/**",
+        ".vscode/**",
+        "**/plugins/**",
+        "**/less/**",
+         "**/libs/**",
+        "**/resources/**",
+        "**/config/**",
+        // "path/subpath/*[!(file1|file2)].scss"
+    ],
+
+
+
